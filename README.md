@@ -1,0 +1,1 @@
+A series of chatGPT generated practice coding challenges, to be done under time constaints. 1-2 hour as desired. 
